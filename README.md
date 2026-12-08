@@ -66,6 +66,21 @@ My projects and lab submissions for AIML.
 - Tested different parameter values and datasets.
 - Evaluated model performance.
 
+### 14. Module 4 – Lab 1: Support Vector Machines (SVM)
+
+- Implemented SVM using the Iris dataset.
+- Tested different feature combinations.
+- Compared different SVM kernels and their accuracy.
+- Visualized decision boundaries.
+
+### 15. Module 4 – Lab 2: Decision Trees
+
+- Implemented Decision Trees using the Iris dataset.
+- Tested different tree depths.
+- Visualized decision boundaries.
+- Predicted flower species using decision rules.
+- Calculated entropy and information gain.
+
 ## Tools & Libraries
 
 Python, Google Colab, NumPy, Pandas, Matplotlib, Scikit-learn, Keras, and Scikit-image.
